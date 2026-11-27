@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "KOPO-Ulsan Report | 제28대 총학생회 월간 보고서",
+  "short_name": "KOPO 보고서",
+  "description": "한국폴리텍 울산캠퍼스 제28대 총학생회 부서별 월간 보고서 · 회장단 전자결재 도장 · 영구 보관함 앱",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1324",
+  "theme_color": "#1B365D",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
